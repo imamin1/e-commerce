@@ -1,6 +1,4 @@
 
-import React from "react";
-
 interface TitlesProps {
   id: number;
   title: string;
@@ -15,11 +13,11 @@ const Titles = () => {
   ];
 
   return (
-    <div className="flex items-center justify-center gap-4 backdrop-blur-xl">
+    <div className="flex flex-col items-stretch gap-1 px-1 lg:flex-row lg:items-center lg:justify-center lg:gap-4 lg:px-0 lg:backdrop-blur-xl">
       {megaMenuItems.map((item) => (
         <div
           key={item.id}
-          className="black-white/70 hover:text-white transition-all duration-300 cursor-pointer"
+          className="cursor-pointer rounded-lg px-3 py-2 text-right text-white/80 transition-all duration-300 hover:text-white lg:px-0 lg:py-0 lg:text-center lg:text-white/70"
         >
           {item.title}
         </div>

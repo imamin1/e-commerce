@@ -1,6 +1,6 @@
 @import "tailwindcss";
 .header {
-  background-image: url("/images/header-bg.jpg");
+  background-image: url("../public/image/freepik_135010951\ 1\ \(2\).png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -19,4 +19,8 @@
 *{
   font-family: "digikala", sans-serif;
   font-weight: bold;
+}
+.search-input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
 }
